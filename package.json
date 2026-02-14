@@ -11,7 +11,8 @@
         "name": "matrix-sdk-crypto",
         "triples": {
             "additional": [
-                "aarch64-apple-darwin"
+                "aarch64-apple-darwin",
+                "riscv64-unknown-linux-gnu"
             ]
         }
     },
@@ -31,7 +32,6 @@
         "lint": "prettier --check .",
         "release-build": "napi build --platform --release --strip",
         "build": "napi build --platform",
-        "postinstall": "node download-lib.js",
         "test": "jest --verbose --testTimeout 10000",
         "doc": "typedoc --tsconfig ."
     },
